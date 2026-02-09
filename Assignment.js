@@ -97,5 +97,5 @@ function  analyzeText(str){
     return longWord;
 }
 
-const output = "Keep coding keep shining";
+// const output = "Keep coding keep shining";
 console.log("longwords:", analyzeText(output))
